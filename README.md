@@ -17,9 +17,7 @@ Enter a Lichess or Chess.com username, pick a game, and Blunder Board finds wher
 - 📊 **Leak finder:** spots patterns across openings, time controls and game phases
 - 🔒 **Private by design:** analysis runs in your browser, with no account or sign-up
 
-**Built with:** React · TypeScript · Vite · Stockfish WASM · Claude Code
-
-**[▶ Try it live](https://YOUR-USERNAME.github.io/blunder-board/)** · [View the code](https://github.com/YOUR-USERNAME/blunder-board)
+**[▶ Try it live](https://Blunder-Board.netlify.app)** · [View the code](https://github.com/YOUR-USERNAME/blunder-board)
 
 
 
