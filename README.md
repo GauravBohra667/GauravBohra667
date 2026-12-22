@@ -6,19 +6,22 @@
 
 ## 🛠️ Builds
 
-🚧 Coming soon. I'll add each project here when I publish it.
+### ♟️ Blunder Board
 
-<!-- Copy this for each build, then delete the "Coming soon" line above:
+**Turn your own chess mistakes into puzzles.**
 
-### 🚀 Project name
+Enter a Lichess or Chess.com username, pick a game, and Blunder Board finds where it went wrong. It then turns those positions into puzzles, so you practise the mistakes you actually make.
 
-What it does, in a sentence or two.
+- 🔍 **Game review:** Stockfish analysis with an evaluation graph, the better move and the line that punishes the mistake
+- 🧩 **Personal puzzles:** find a better move in your own games, with missed puzzles brought back later
+- 📊 **Leak finder:** spots patterns across openings, time controls and game phases
+- 🔒 **Private by design:** analysis runs in your browser, with no account or sign-up
 
-`Tool` `Tool` `Tool`
+**Built with:** React · TypeScript · Vite · Stockfish WASM · Claude Code
 
-🔗 [Live app](https://) · 💻 [Code](https://)
+**[▶ Try it live](https://YOUR-USERNAME.github.io/blunder-board/)** · [View the code](https://github.com/YOUR-USERNAME/blunder-board)
 
--->
+
 
 ## 🏆 Hackathons
 
