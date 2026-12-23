@@ -37,9 +37,9 @@ What it does, in a sentence or two.
 
 ## 📫 Reach me
 
-• Email: gauravb667@gmail.com
+**• Email:** gauravb667@gmail.com
 
-• LinkedIN: linkedin.com/in/gaurav-bohra667
+**• LinkedIN:** linkedin.com/in/gaurav-bohra667
 
 
 💬 I'm happy to talk about economics, markets or anything you're building.
