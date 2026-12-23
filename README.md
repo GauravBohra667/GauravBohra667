@@ -20,19 +20,6 @@
 
 **Stacks so far:** React · TypeScript · Vite · Stockfish · Netlify 
 
----
-
-### 🧰 Stacks so far
-
-| Stack | Builds |
-|:--|:-:|
-| React | 1 |
-| TypeScript | 1 |
-| Vite | 1 |
-| Stockfish | 1 |
-| Netlify | 1 |
-| Claude Code | 1 |
-
 ## 🏆 Hackathons
 
 🌱 None yet. My first one will go here, with what I built, the code and a demo.
