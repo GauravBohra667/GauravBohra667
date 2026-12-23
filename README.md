@@ -39,7 +39,7 @@ What it does, in a sentence or two.
 
 **• Email:** gauravb667@gmail.com
 
-**• LinkedIN:** linkedin.com/in/gaurav-bohra667
+**• LinkedIn:** [linkedin.com/in/gaurav-bohra667](https://www.linkedin.com/in/gaurav-bohra667)
 
 
 💬 I'm happy to talk about economics, markets or anything you're building.
