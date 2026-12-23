@@ -8,18 +8,30 @@
 
 ### ♟️ Blunder Board
 
-**Turn your own chess mistakes into puzzles.**
+**Turn your own chess mistakes into puzzles**, using your Lichess or Chess.com games.
 
-Enter a Lichess or Chess.com username, pick a game, and Blunder Board finds where it went wrong. It then turns those positions into puzzles, so you practise the mistakes you actually make.
+| Feature | What it does |
+|:--|:--|
+| 🔍 **Game review** | Finds your blunders and shows the better move |
+| 🧩 **Personal puzzles** | Turns those blunders into puzzles |
+| 📊 **Leak finder** | Spots patterns in your mistakes |
+| 🔒 **Private** | Runs in your browser, no sign-up |
+| 🔗 **Links** | [▶ Try it live](https://blunder-board.netlify.app) · [View the code](https://github.com/GauravBohra667/blunder-board) |
 
-- 🔍 **Game review:** Stockfish analysis with an evaluation graph, the better move and the line that punishes the mistake
-- 🧩 **Personal puzzles:** find a better move in your own games, with missed puzzles brought back later
-- 📊 **Leak finder:** spots patterns across openings, time controls and game phases
-- 🔒 **Private by design:** analysis runs in your browser, with no account or sign-up
+**Stacks so far:** React · TypeScript · Vite · Stockfish · Netlify 
 
-**[▶ Try it live](https://Blunder-Board.netlify.app)** · [View the code](https://github.com/GauravBohra667/blunder-board)
+---
 
+### 🧰 Stacks so far
 
+| Stack | Builds |
+|:--|:-:|
+| React | 1 |
+| TypeScript | 1 |
+| Vite | 1 |
+| Stockfish | 1 |
+| Netlify | 1 |
+| Claude Code | 1 |
 
 ## 🏆 Hackathons
 
