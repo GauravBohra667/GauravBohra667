@@ -18,7 +18,19 @@
 | 🔒 **Private** | Runs in your browser, no sign-up |
 | 🔗 **Links** | [▶ Try it live](https://blunder-board.netlify.app) · [View the code](https://github.com/GauravBohra667/blunder-board) |
 
-**Stacks so far:** React · TypeScript · Vite · Stockfish · Netlify 
+### 📈 Options Lab
+
+**See how hedging affects an options trade**, using simulated prices.
+
+| Feature | What it does |
+|:--|:--|
+| 🧮 **Pricing engine** | Works out what an option is worth |
+| 🧱 **Strategy builder** | Shows what a trade could make or lose |
+| 🎯 **Hedging simulator** | Explains why a hedged trade won or lost |
+| 📉 **Volatility smile** | Plots implied volatility from your own CSV |
+| 🔗 **Links** | [▶ Try it live](https://options-lab-app.pages.dev) · [View the code](https://github.com/GauravBohra667/options-lab) |
+
+**Stacks so far:** React · TypeScript · Vite · Rust · WebAssembly · Stockfish · Netlify · Cloudflare Pages 
 
 ## 🏆 Hackathons
 
